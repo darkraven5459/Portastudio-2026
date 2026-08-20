@@ -1,0 +1,21 @@
+# Ignore build files and IDE settings
+/build/
+/.vs/
+/.idea/
+/.vscode/
+/CMakeFiles/
+/CMakeCache.txt
+Makefile
+*.user
+*.suo
+*.swp
+
+# macOS
+.DS_Store
+
+# JUCE artifact directories
+/Builds/
+/Build/
+
+# Node artifacts (if you prototype with Electron)
+node_modules/
